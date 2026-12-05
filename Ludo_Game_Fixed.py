@@ -1,4 +1,4 @@
-#DataFlair - Importing Modules.
+#Importing Modules.
 from tkinter import *
 from tkinter import messagebox
 from PIL import Image, ImageTk, ImageDraw
